@@ -1,0 +1,95 @@
+.dashboard{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: grid;
+  grid-template-rows: 70px auto;
+  grid-template-columns: 220px 280px 1fr;
+  gap: 0;
+}
+.dashboard .header{
+  grid-column: 1/span 3;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.dashboard .menu{
+  background: rgba(255, 255, 255, 0.95);
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+.dashboard .sidebar{
+  background: rgba(255, 255, 255, 0.9);
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard .sidebar-content h3{
+  color: #2c3e50;
+  font-size: 16px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+.dashboard .sidebar-content p{
+  color: #34495e;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.dashboard .service-item{
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 5px;
+}
+
+.dashboard .service-item img{
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.dashboard .outlet{
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  overflow-y: auto;
+}
+.header .logo{
+  width: 40px;
+  margin-right: 15px;
+}
+.header .logotext{
+  font-size: 20pt;
+  font-weight: bold;
+  margin-right: auto;
+}
+.header .logotext span{
+  color: #667eea;
+}
+.header .logouticon{
+  width: 40px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.header .fullnametext{
+  font-size: 14pt;
+  font-weight: bold;
+  margin-left: 15px;
+  cursor: pointer;
+}
+.header .logouticon:hover{
+  opacity: 0.65;
+}
+
